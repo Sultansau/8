@@ -1,0 +1,23 @@
+HTTP/2 200 
+age: 0
+cache-control: private, no-cache, no-store, max-age=0, must-revalidate
+content-type: text/html; charset=utf-8
+date: Thu, 30 Oct 2025 18:07:33 GMT
+link: </_next/static/media/561aaecfb73078e1-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/57ad64ad8002e6b7-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/5b6bcf062f921942-s.p.otf>; rel=preload; as="font"; crossorigin=""; type="font/otf", </_next/static/media/76d662f50335d39c-s.p.otf>; rel=preload; as="font"; crossorigin=""; type="font/otf", </_next/static/media/e2b4e710b9760801-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/media/e9f1c10244402551-s.p.woff2>; rel=preload; as="font"; crossorigin=""; type="font/woff2", </_next/static/css/0f37e22dce1fc5c1.css>; rel=preload; as="style", </_next/static/css/8c68b0ffb318333c.css>; rel=preload; as="style", </_next/static/css/09ac86eb5a7a119c.css>; rel=preload; as="style"
+pathname: /
+server: Vercel
+strict-transport-security: max-age=63072000
+vary: rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch
+x-f-app-pay: false
+x-f-aud-p: true
+x-f-exc-art: true
+x-f-exc-edt: true
+x-f-mada-pay: true
+x-f-sub: true
+x-f-sub-btn: true
+x-f-sub-lnk: true
+x-f-t-aud: true
+x-matched-path: /
+x-vercel-cache: MISS
+x-vercel-id: dxb1::fra1::9c98v-1761847650942-98a5e607d79d
+

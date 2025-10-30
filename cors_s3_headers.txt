@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+x-amz-id-2: u4ktja02Vs5fBZ6IOqc9rwggJPktCe1kJ4UMmAO/Hh2Gx0q4mTUG1y2fy1zOdNHljR2QfXy8aVU=
+x-amz-request-id: 62ACMQMPV9E2S0ZM
+Date: Thu, 30 Oct 2025 18:07:44 GMT
+Access-Control-Allow-Origin: *
+Access-Control-Allow-Methods: GET, PUT, POST, DELETE, HEAD
+Vary: Origin, Access-Control-Request-Headers, Access-Control-Request-Method
+Last-Modified: Thu, 15 Feb 2024 13:19:04 GMT
+ETag: "f057c01239f9cbfab9c21ff2fdc34fd3"
+x-amz-server-side-encryption: AES256
+Accept-Ranges: bytes
+Content-Type: image/jpeg
+Content-Length: 3012
+Server: AmazonS3
+
